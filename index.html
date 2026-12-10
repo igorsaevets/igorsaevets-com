@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Igor Saevets &mdash; Entrepreneur, Product Manager and AI Expert</title>
-<meta name="description" content="Igor Saevets is an entrepreneur in Los Angeles. He has founded more than ten companies over fifteen years, built six infrastructure organizations including the KrokIT Startup Accelerator, and mentored more than one hundred IT startups. Now building open-source AI tools for developers.">
+<meta name="description" content="Igor Saevets is an entrepreneur in Los Angeles. He has founded more than ten companies over fifteen years, built six infrastructure organizations including the KrokIT Startup Accelerator, and mentored more than one hundred IT startups. Now building AI products, most of them open source.">
 <link rel="canonical" href="https://igorsaevets.com/">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -21,19 +21,19 @@
 
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Igor Saevets &mdash; Entrepreneur, Product Manager and AI Expert">
-<meta property="og:description" content="Entrepreneur who founded 10+ companies and 6 infrastructure organizations, and mentored 100+ IT startups. Now building open-source AI tools for developers.">
+<meta property="og:description" content="Entrepreneur who founded 10+ companies and 6 infrastructure organizations, and mentored 100+ IT startups. Now building AI products, most of them open source.">
 <meta property="og:url" content="https://igorsaevets.com/">
 <meta property="og:site_name" content="Igor Saevets">
 <meta property="profile:first_name" content="Igor">
 <meta property="profile:last_name" content="Saevets">
-<meta property="og:image" content="https://igorsaevets.com/og.png">
+<meta property="og:image" content="https://igorsaevets.com/og-profile.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Igor Saevets, Entrepreneur, Product Manager and AI Expert.">
+<meta property="og:image:alt" content="Igor Saevets, Entrepreneur, Product Manager and AI Expert, Los Angeles. Founder of 10+ companies and 6 organizations that help founders. Mentor to 100+ IT startups. Now building AI products.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Igor Saevets &mdash; Entrepreneur, Product Manager and AI Expert">
-<meta name="twitter:description" content="Entrepreneur who founded 10+ companies and 6 infrastructure organizations, and mentored 100+ IT startups. Now building open-source AI tools for developers.">
-<meta name="twitter:image" content="https://igorsaevets.com/og.png">
+<meta name="twitter:description" content="Entrepreneur who founded 10+ companies and 6 infrastructure organizations, and mentored 100+ IT startups. Now building AI products, most of them open source.">
+<meta name="twitter:image" content="https://igorsaevets.com/og-profile.png">
 
 <script type="application/ld+json">
 {
@@ -44,7 +44,7 @@
       "@id": "https://igorsaevets.com/#profilepage",
       "url": "https://igorsaevets.com/",
       "dateCreated": "2026-07-24T22:18:48-07:00",
-      "dateModified": "2026-12-10T10:00:00-08:00",
+      "dateModified": "2026-12-10T02:17:54-08:00",
       "mainEntity": {"@id": "https://igorsaevets.com/#person"}
     },
     {
@@ -53,10 +53,9 @@
       "name": "Igor Saevets",
       "alternateName": ["Игорь Саевец"],
       "url": "https://igorsaevets.com/",
-      "image": "https://igorsaevets.com/og.png",
       "mainEntityOfPage": "https://igorsaevets.com/",
       "jobTitle": "Entrepreneur, Product Manager and AI Expert",
-      "description": "Igor Saevets is an entrepreneur in Los Angeles. He has founded more than ten companies over fifteen years, including a CCTV installer (his first business, at eighteen) and a pre-insulated-pipes manufacturer that cleared more than one million dollars in net profit in its best year. He has also founded six infrastructure organizations — the KrokIT Startup Accelerator, a business incubator, a startup pitch competition, a technopark, a Fablab prototyping center, and a free online product-management course — and mentored more than one hundred IT startups. He now builds open-source AI tools for developers.",
+      "description": "Igor Saevets is an entrepreneur in Los Angeles. He has founded more than ten companies over fifteen years, including a CCTV installer (his first business, at eighteen) and a pre-insulated-pipes manufacturer that cleared more than one million dollars in net profit in its best year. He has also founded six infrastructure organizations — the KrokIT Startup Accelerator, a business incubator, a startup pitch competition, a technopark, a Fablab prototyping center, and a free online product-management course — and mentored more than one hundred IT startups. He now builds AI products, most of them open source.",
       "homeLocation": {"@type": "Place", "name": "Los Angeles, California, United States"},
       "worksFor": {"@id": "https://igorsaevets.com/#page2ai"},
       "identifier": [
@@ -141,6 +140,16 @@
       "license": "https://opensource.org/licenses/MIT",
       "author": {"@id": "https://igorsaevets.com/#person"},
       "description": "Multi-engine OCR quorum for scanned PDFs. Accepts a word only when independent OCR engines agree and reports the ones they do not, so text extracted for AI and search can be relied on. No language model participates in transcription."
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://igorsaevets.com/#business-idei",
+      "name": "Business_Idei",
+      "codeRepository": "https://github.com/igorsaevets/business-idei-open",
+      "programmingLanguage": "Python",
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {"@id": "https://igorsaevets.com/#person"},
+      "description": "An open method for finding a US business niche with AI agents: an idea advances through gates G1 to G6 only on evidence from public data such as government purchases, regulators' data and public registries, so weak ideas are closed early and cheaply."
     }
   ]
 }
@@ -208,6 +217,7 @@ h2 {
 }
 @media (min-width: 560px) {
   .projects { grid-template-columns: 1fr 1fr; }
+  .projects .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 .card {
   display: block;
@@ -257,7 +267,7 @@ footer time { font-variant-numeric: tabular-nums; }
 <p class="role">Entrepreneur, Product Manager and AI Expert, Los Angeles</p>
 
 <p class="bio">
-I am an entrepreneur who has founded more than ten companies over fifteen years. My first business, at eighteen, was going door to door to private houses selling and installing closed-circuit camera systems &mdash; I took a deposit, used it to buy the equipment, installed it with a friend, and collected the balance on delivery. One later business, which manufactured pre-insulated pipes and installed district-heating networks, earned more than one million dollars in net profit in its best year. I write code, and I studied STEM.
+I am an entrepreneur who has founded more than ten companies over fifteen years. My first business, at eighteen, was going door to door to private houses selling and installing closed-circuit camera systems &mdash; I took a deposit, used it to buy the equipment, installed it with a friend, and collected the balance on delivery. One later business, which manufactured pre-insulated pipes and installed district-heating networks, earned more than one million dollars in net profit in its best year. I am technical: I studied STEM and write code myself.
 </p>
 
 <p class="bio">
@@ -265,7 +275,7 @@ I have also founded infrastructure organizations to help other founders: a start
 </p>
 
 <p class="bio">
-Now I build open-source AI tools for developers. <a href="/about/">More about my businesses and projects &rarr;</a>
+Now I build AI products, most of them open source. <a href="/about/">More about my businesses and projects &rarr;</a>
 </p>
 
 <h2>Projects</h2>
@@ -279,8 +289,8 @@ Now I build open-source AI tools for developers. <a href="/about/">More about my
   <a class="card" href="https://ironmemo.com/">
     <h3>IronMemo &mdash; meeting notes you can audit</h3>
     <p><strong>Pain.</strong> By next week nobody remembers the exact commitment, and the recording &mdash; if anyone kept it &mdash; is unsearchable.
-    <strong>Problem.</strong> Existing notetakers summarize; they do not verify. A paraphrased commitment is not the commitment.
-    <strong>What it is.</strong> Meeting intelligence with a searchable transcript, decisions and action items tied to source timestamps, Zoom and Google Meet and Microsoft Teams, thirty-plus languages. Free tier.</p>
+    <strong>Problem.</strong> A summary is a paraphrase. When a decision is disputed, you need the exact words and the moment they were said.
+    <strong>What it is.</strong> Meeting notes for Zoom, Google Meet and Microsoft Teams in more than thirty languages: a searchable transcript, plus decisions and action items tied to the moment they were said. Free plan.</p>
   </a>
   <a class="card" href="https://github.com/igorsaevets/ai-second-opinion">
     <h3>AI Second Opinion &mdash; one document, several independent models</h3>
@@ -294,6 +304,12 @@ Now I build open-source AI tools for developers. <a href="/about/">More about my
     <strong>Problem.</strong> A single OCR engine can invent words a human reader would never see &mdash; the AI has no way to tell.
     <strong>What it is.</strong> Multi-engine OCR quorum. Accepts a word only when independent engines agree, flags the ones they do not, and keeps every language model out of the transcription path.</p>
   </a>
+  <a class="card" href="https://github.com/igorsaevets/business-idei-open">
+    <h3>Business_Idei &mdash; finding a US business, testing demand with facts</h3>
+    <p><strong>Pain.</strong> Most new businesses fail: of the US establishments opened in 2013, only about a third were still operating ten years later.
+    <strong>Problem.</strong> People launch without testing demand, and testing it properly is slow and expensive.
+    <strong>What it is.</strong> An open method run by AI agents. An idea moves through gates G1&ndash;G6 only with evidence from public data &mdash; government purchases, regulators' data, public registries &mdash; so weak ideas are closed early and cheaply. Scripts with tests, MIT.</p>
+  </a>
 </div>
 
 <h2>Open-source contributions</h2>
@@ -305,9 +321,9 @@ developer, each explained in plain English with links to the public record on Gi
 
 <h2>Media</h2>
 <p class="contact">
-<a href="/media/">Publications that mention me</a> &mdash; Belarusian and Russian outlets between 2019 and
-2022, with dates, the original headlines and archived copies. An index for reference, not a claim of
-endorsement.
+<a href="/media/">Publications that mention me</a> &mdash; Belarusian, Russian and English-language outlets
+between 2015 and 2026, with dates, the original headlines and archived copies. An index for reference,
+not a claim of endorsement.
 </p>
 
 <h2>Elsewhere</h2>
