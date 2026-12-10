@@ -44,7 +44,7 @@
       "@id": "https://igorsaevets.com/#profilepage",
       "url": "https://igorsaevets.com/",
       "dateCreated": "2026-07-24T22:18:48-07:00",
-      "dateModified": "2026-12-10T09:30:00-08:00",
+      "dateModified": "2026-12-10T10:00:00-08:00",
       "mainEntity": {"@id": "https://igorsaevets.com/#person"}
     },
     {
@@ -110,6 +110,37 @@
       "author": {"@id": "https://igorsaevets.com/#person"},
       "isAccessibleForFree": true,
       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://igorsaevets.com/#ironmemo",
+      "name": "IronMemo",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://ironmemo.com/",
+      "description": "Meeting intelligence with a searchable transcript, decisions and action items tied to source timestamps, and more than thirty languages. Zoom, Google Meet, Microsoft Teams. Free tier.",
+      "author": {"@id": "https://igorsaevets.com/#person"},
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free tier with paid upgrades"}
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://igorsaevets.com/#ai-second-opinion",
+      "name": "AI Second Opinion",
+      "codeRepository": "https://github.com/igorsaevets/ai-second-opinion",
+      "programmingLanguage": "Python",
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {"@id": "https://igorsaevets.com/#person"},
+      "description": "Sends one document to several independent AI models in parallel and verifies mechanically that each did the research it claims, instead of inventing sources."
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://igorsaevets.com/#scanquorum",
+      "name": "ScanQuorum",
+      "codeRepository": "https://github.com/igorsaevets/scanquorum",
+      "programmingLanguage": "Python",
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {"@id": "https://igorsaevets.com/#person"},
+      "description": "Multi-engine OCR quorum for scanned PDFs. Accepts a word only when independent OCR engines agree and reports the ones they do not, so text extracted for AI and search can be relied on. No language model participates in transcription."
     }
   ]
 }
@@ -170,6 +201,14 @@ h2 {
   color: var(--muted);
   margin: 2.5rem 0 1rem;
 }
+.projects {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 560px) {
+  .projects { grid-template-columns: 1fr 1fr; }
+}
 .card {
   display: block;
   padding: 1rem 1.25rem;
@@ -229,13 +268,33 @@ I have also founded infrastructure organizations to help other founders: a start
 Now I build open-source AI tools for developers. <a href="/about/">More about my businesses and projects &rarr;</a>
 </p>
 
-<h2>Project</h2>
-<a class="card" href="https://page2ai.net/">
-  <h3>Page2AI &mdash; any web page to clean Markdown</h3>
-  <p><strong>Pain.</strong> LLMs read web pages full of navigation, cookie banners and tracking scripts &mdash; none of which the model needs.
-  <strong>Problem.</strong> Developers paste raw HTML into ChatGPT and clean it by hand, losing time and context on every lookup.
-  <strong>What it is.</strong> Open-source toolkit &mdash; Chrome extension, Firefox add-on, Model Context Protocol server, and npm libraries &mdash; that converts any page to clean Markdown. Runs locally. Free, MIT, and stays free.</p>
-</a>
+<h2>Projects</h2>
+<div class="projects">
+  <a class="card" href="https://page2ai.net/">
+    <h3>Page2AI &mdash; any web page to clean Markdown</h3>
+    <p><strong>Pain.</strong> LLMs read web pages full of navigation, cookie banners and tracking scripts &mdash; none of which the model needs.
+    <strong>Problem.</strong> Developers paste raw HTML into ChatGPT and clean it by hand, losing time and context on every lookup.
+    <strong>What it is.</strong> Open-source toolkit &mdash; Chrome extension, Firefox add-on, Model Context Protocol server, and npm libraries &mdash; that converts any page to clean Markdown. Runs locally. Free, MIT, and stays free.</p>
+  </a>
+  <a class="card" href="https://ironmemo.com/">
+    <h3>IronMemo &mdash; meeting notes you can audit</h3>
+    <p><strong>Pain.</strong> By next week nobody remembers the exact commitment, and the recording &mdash; if anyone kept it &mdash; is unsearchable.
+    <strong>Problem.</strong> Existing notetakers summarize; they do not verify. A paraphrased commitment is not the commitment.
+    <strong>What it is.</strong> Meeting intelligence with a searchable transcript, decisions and action items tied to source timestamps, Zoom and Google Meet and Microsoft Teams, thirty-plus languages. Free tier.</p>
+  </a>
+  <a class="card" href="https://github.com/igorsaevets/ai-second-opinion">
+    <h3>AI Second Opinion &mdash; one document, several independent models</h3>
+    <p><strong>Pain.</strong> One AI model can be confidently wrong, and you cannot tell from its tone.
+    <strong>Problem.</strong> Asking a second model costs money and the output is also an unverified opinion.
+    <strong>What it is.</strong> Open-source Python tool that sends the same question to several independent AI models in parallel, shows where they disagree, and mechanically verifies each one did the research it claims instead of inventing sources.</p>
+  </a>
+  <a class="card" href="https://github.com/igorsaevets/scanquorum">
+    <h3>ScanQuorum &mdash; OCR you can trust</h3>
+    <p><strong>Pain.</strong> A scanned PDF often has an invisible text layer your AI quotes as fact.
+    <strong>Problem.</strong> A single OCR engine can invent words a human reader would never see &mdash; the AI has no way to tell.
+    <strong>What it is.</strong> Multi-engine OCR quorum. Accepts a word only when independent engines agree, flags the ones they do not, and keeps every language model out of the transcription path.</p>
+  </a>
+</div>
 
 <h2>Open-source contributions</h2>
 <p class="contact">
