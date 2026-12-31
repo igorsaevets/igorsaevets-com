@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verification over generation: why I don&rsquo;t trust a single AI model &mdash; Igor Saevets</title>
+<meta name="description" content="One AI model, one OCR engine, one meeting summary: each is fluent and each can be confidently wrong. Igor Saevets on building AI products whose output can be checked &mdash; quorums, timestamps and word-for-word citation checks.">
+<link rel="canonical" href="https://igorsaevets.com/notes/verification-over-generation/">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Verification over generation: why I don&rsquo;t trust a single AI model">
+<meta property="og:description" content="Fluent is not the same as true. Make AI output checkable: quorums, timestamps, word-for-word checks.">
+<meta property="og:url" content="https://igorsaevets.com/notes/verification-over-generation/">
+<meta property="og:site_name" content="Igor Saevets">
+<meta property="og:image" content="https://igorsaevets.com/og-profile.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Verification over generation: why I don't trust a single AI model",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "author": {"@id": "https://igorsaevets.com/#person"},
+  "mainEntityOfPage": "https://igorsaevets.com/notes/verification-over-generation/"
+}
+</script>
+<style>
+:root{--bg:#fff;--fg:#111;--muted:#666;--link:#0047ab}
+@media (prefers-color-scheme:dark){:root{--bg:#0d0d0d;--fg:#eee;--muted:#9aa0a6;--link:#7ab7ff}}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color:var(--fg);background:var(--bg);line-height:1.6}
+main{max-width:720px;margin:0 auto;padding:3rem 1.5rem}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 .5rem;letter-spacing:-.01em}
+.meta{color:var(--muted);margin:0 0 2rem}
+.meta a{color:var(--link);text-decoration:none}
+p{font-size:1.05rem;margin:0 0 1rem}
+p a{color:var(--link)}
+h2{font-size:1.2rem;margin:2rem 0 .75rem}
+ul{padding-left:1.3rem}
+li{margin-bottom:.4rem;font-size:1.05rem}
+footer{margin-top:3rem;color:var(--muted);font-size:.85rem}
+footer a{color:var(--link)}
+</style>
+</head>
+<body>
+<main>
+<h1>Verification over generation: why I don&rsquo;t trust a single AI model</h1>
+<p class="meta"><time datetime="2026-12-31">2026-12-31</time> &middot; <a href="/notes/">&larr; all notes</a></p>
+
+<p>After fifteen years of founding companies and mentoring more than a hundred startups,
+I now build AI products. Almost all of them exist because of one observation: a single AI
+system&rsquo;s output is fluent whether or not it is true, and fluency is exactly what makes
+the errors hard to spot.</p>
+
+<p>A meeting summary reads perfectly &mdash; and quietly drops the one commitment that
+mattered. An OCR engine returns clean text &mdash; including a word it invented that your
+AI then quotes as fact. A language model cites sources with total confidence &mdash;
+some of which do not exist. In each case the failure is not that the machine made a
+mistake; it is that nothing in the output lets you check.</p>
+
+<h2>The pattern I keep building</h2>
+<ul>
+  <li><strong>Quorum, not oracle.</strong> <a href="https://github.com/igorsaevets/scanquorum">ScanQuorum</a>
+  accepts a scanned word only when independent OCR engines agree, and flags the rest.
+  <a href="https://github.com/igorsaevets/ai-second-opinion">AI Second Opinion</a> sends the
+  same document to several independent models and shows where they disagree.</li>
+  <li><strong>Point back to the source.</strong> <a href="https://ironmemo.com/">IronMemo</a>
+  ties every decision and action item to the exact moment it was said, so a disputed
+  summary can be settled by the recording, not by memory.</li>
+  <li><strong>Check mechanically, not by tone.</strong> A citation either matches the
+  source word for word or it does not. That test needs no second opinion &mdash; which is
+  the idea behind <a href="https://github.com/igorsaevets/krokai-law">KrokAI Law</a>.</li>
+</ul>
+
+<h2>A checklist I give founders</h2>
+<ul>
+  <li>Where can a user verify this output in under a minute?</li>
+  <li>What does the product do when two independent methods disagree &mdash; hide it, or show it?</li>
+  <li>Which parts of the pipeline are deterministic, and can you keep the model out of them?</li>
+  <li>If the model invents something tomorrow, how will you know &mdash; from a test, or from a customer?</li>
+</ul>
+
+<p>Generation is getting cheaper every month. Verification is where the trust &mdash; and
+I believe the value &mdash; is moving.</p>
+
+<footer>
+By <a href="/">Igor Saevets</a>. Drafted with AI assistance and reviewed by the author.
+</footer>
+</main>
+</body>
+</html>

@@ -44,7 +44,7 @@
       "@id": "https://igorsaevets.com/#profilepage",
       "url": "https://igorsaevets.com/",
       "dateCreated": "2026-07-24T22:18:48-07:00",
-      "dateModified": "2026-12-10T02:17:54-08:00",
+      "dateModified": "2026-12-31T10:30:00-08:00",
       "mainEntity": {"@id": "https://igorsaevets.com/#person"}
     },
     {
@@ -58,6 +58,10 @@
       "description": "Igor Saevets is an entrepreneur in Los Angeles. He has founded more than ten companies over fifteen years, including a CCTV installer (his first business, at eighteen) and a pre-insulated-pipes manufacturer that cleared more than one million dollars in net profit in its best year. He has also founded six infrastructure organizations — the KrokIT Startup Accelerator, a business incubator, a startup pitch competition, a technopark, a Fablab prototyping center, and a free online product-management course — and mentored more than one hundred IT startups. He now builds AI products, most of them open source.",
       "homeLocation": {"@type": "Place", "name": "Los Angeles, California, United States"},
       "worksFor": {"@id": "https://igorsaevets.com/#page2ai"},
+      "alumniOf": [
+        {"@type": "CollegeOrUniversity", "name": "Minsk State Higher Radio-Technical College"},
+        {"@type": "CollegeOrUniversity", "name": "Institute of Management and Entrepreneurship"}
+      ],
       "identifier": [
         {"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0006-8636-1377"},
         {"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q140865357"}
@@ -79,7 +83,10 @@
         "Large language models",
         "Model Context Protocol",
         "Web content extraction",
-        "Open source software"
+        "Open source software",
+        "AI agents",
+        "AI-assisted software development",
+        "Verification of AI output"
       ]
     },
     {
@@ -264,7 +271,9 @@ footer time { font-variant-numeric: tabular-nums; }
 <main>
 
 <h1>Igor Saevets</h1>
-<p class="role">Entrepreneur, Product Manager and AI Expert, Los Angeles</p>
+<p class="role">Serial entrepreneur &middot; AI product manager &amp; engineer &middot; startup mentor &mdash; Los Angeles</p>
+
+<p class="bio"><strong>In short:</strong> I founded 10+ companies over fifteen years, built an accelerator, an incubator and four other organizations that help founders, and mentored 100+ IT startups. Now I design and ship AI products myself &mdash; product, architecture and code, increasingly with AI coding agents working under tests and review.</p>
 
 <p class="bio">
 I am an entrepreneur who has founded more than ten companies over fifteen years. My first business, at eighteen, was going door to door to private houses selling and installing closed-circuit camera systems &mdash; I took a deposit, used it to buy the equipment, installed it with a friend, and collected the balance on delivery. One later business, which manufactured pre-insulated pipes and installed district-heating networks, earned more than one million dollars in net profit in its best year. I am technical: I studied STEM and write code myself.
@@ -310,12 +319,18 @@ Now I build AI products, most of them open source. <a href="/about/">More about 
     <strong>Problem.</strong> People launch without testing demand, and testing it properly is slow and expensive.
     <strong>What it is.</strong> An open method run by AI agents. An idea moves through gates G1&ndash;G6 only with evidence from public data &mdash; government purchases, regulators' data, public registries &mdash; so weak ideas are closed early and cheaply. Scripts with tests, MIT.</p>
   </a>
+  <a class="card" href="https://github.com/igorsaevets/krokai-law">
+    <h3>KrokAI Law &mdash; AI-drafted petitions, checked word for word</h3>
+    <p><strong>Pain.</strong> AI drafts legal text fluently &mdash; including quotations that do not exist.
+    <strong>Problem.</strong> In an immigration petition, one invented citation can sink the case.
+    <strong>What it is.</strong> Free open-source workspace for USCIS I-140 and O-1 petitions that verifies every quotation against the law on your disk and ties each fact to its exhibit. Runs offline, MIT.</p>
+  </a>
 </div>
 
 <h2>Open-source contributions</h2>
 <p class="contact">
 <a href="/contributions/">Bug reports and fixes</a> I contributed to open-source software made by
-Microsoft, Xiaomi, Pydantic, Jina AI, the Model Context Protocol project, and an open-source
+Microsoft, Xiaomi, Pydantic, Jina AI, the Model Context Protocol project, OpenCode, and an open-source
 developer, each explained in plain English with links to the public record on GitHub.
 </p>
 
@@ -324,6 +339,31 @@ developer, each explained in plain English with links to the public record on Gi
 <a href="/media/">Publications that mention me</a> &mdash; Belarusian, Russian and English-language outlets
 between 2015 and 2026, with dates, the original headlines and archived copies. An index for reference,
 not a claim of endorsement.
+</p>
+
+<h2>Education &amp; technical background</h2>
+<p class="contact">
+Diploma in radio-electronics teaching, Minsk State Higher Radio-Technical College
+(2010), evaluated in the US by IEE as equivalent to a <strong>Master of Science and a
+Bachelor of Science in Electronics and Communication Engineering</strong>; and a diploma
+in political science, Institute of Management and Entrepreneurship (2015), evaluated as
+equivalent to a <strong>Bachelor of Arts in Political Science</strong>. Plus programming
+coursework including algorithms. I write and review code myself &mdash; Python and
+TypeScript in the open-source projects above.
+</p>
+
+<h2>Mentoring &amp; consulting</h2>
+<p class="contact">
+I mentor founders through Founder Institute Los Angeles and have mentored with
+Google for Startups. I take a small number of mentoring, expert-call and
+AI-product-review engagements: <a href="mailto:igor@igorsaevets.com">igor@igorsaevets.com</a>
+&mdash; tell me what you are building and the decision you are stuck on.
+</p>
+
+<h2>Writing</h2>
+<p class="contact">
+<a href="/notes/">Notes</a> &mdash; short pieces on building AI products you can verify,
+plus the engineering write-ups behind my <a href="/contributions/">open-source contributions</a>.
 </p>
 
 <h2>Elsewhere</h2>
@@ -343,7 +383,7 @@ route and it leaves a public record other people can find.
 </p>
 
 <footer>
-Last updated <time datetime="2026-12-10">2026-12-10</time>.
+Last updated <time datetime="2026-12-31">2026-12-31</time>.
 Source: <a href="https://github.com/igorsaevets/igorsaevets-com">github.com/igorsaevets/igorsaevets-com</a>.
 </footer>
 
